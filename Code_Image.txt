@@ -1,0 +1,20 @@
+1- background
+#F3F4F6
+2- wallpaper
+#D1D5DB
+3- The Header Color
+#FFFFFF
+4-filter
+#1A1A1B
+4- card sales
+#2563EB
+5-card order
+#4F46E5
+6-card AOV
+#B55D6D
+7- card on time
+#D6513E
+8- card canceled
+#1A1A1B
+9- MOM%
+#D6513E,#10B981
